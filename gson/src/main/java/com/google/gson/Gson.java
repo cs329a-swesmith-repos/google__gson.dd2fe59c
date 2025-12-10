@@ -1359,7 +1359,7 @@ public final class Gson {
       Class<?> expectedTypeWrapped = Primitives.wrap(typeOfT.getRawType());
       if (object != null && !expectedTypeWrapped.isInstance(object)) {
         throw new ClassCastException(
-            "Type adapter '"
+            "Type adapter "
                 + typeAdapter
                 + "' returned wrong type; requested "
                 + typeOfT.getRawType()
