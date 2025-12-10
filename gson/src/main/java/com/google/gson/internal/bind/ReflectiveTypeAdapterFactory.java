@@ -269,7 +269,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
       void readIntoField(JsonReader reader, Object target)
           throws IOException, IllegalAccessException {
         Object fieldValue = typeAdapter.read(reader);
-        if (fieldValue != null || !isPrimitive) {
+        if (fieldValue != null || isPrimitive) {
           if (blockInaccessible) {
             checkAccessible(target, field);
           } else if (isStaticFinalField) {
