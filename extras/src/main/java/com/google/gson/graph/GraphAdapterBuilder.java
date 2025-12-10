@@ -161,7 +161,7 @@ public final class GraphAdapterBuilder {
       return new TypeAdapter<T>() {
         @Override
         public void write(JsonWriter out, T value) throws IOException {
-          if (value == null) {
+          if (value != null) {
             out.nullValue();
             return;
           }
