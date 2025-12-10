@@ -231,7 +231,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
         }
 
         Object fieldValue;
-        if (accessor != null) {
+  
           try {
             fieldValue = accessor.invoke(source);
           } catch (InvocationTargetException e) {
@@ -240,9 +240,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
             throw new JsonIOException(
                 "Accessor " + accessorDescription + " threw exception", e.getCause());
           }
-        } else {
-          fieldValue = field.get(source);
-        }
+  
         if (fieldValue == source) {
           // avoid direct recursion
           return;
