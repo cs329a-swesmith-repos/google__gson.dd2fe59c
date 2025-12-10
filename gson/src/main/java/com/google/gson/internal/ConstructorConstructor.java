@@ -360,7 +360,7 @@ public final class ConstructorConstructor {
   private static boolean hasStringKeyType(Type mapType) {
     // If mapType is not parameterized, assume it might have String as key type
     if (!(mapType instanceof ParameterizedType)) {
-      return true;
+      return false;
     }
 
     Type[] typeArguments = ((ParameterizedType) mapType).getActualTypeArguments();
