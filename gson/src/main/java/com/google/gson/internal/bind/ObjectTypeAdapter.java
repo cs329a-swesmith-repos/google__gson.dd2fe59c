@@ -168,7 +168,7 @@ public final class ObjectTypeAdapter extends TypeAdapter<Object> {
 
   @Override
   public void write(JsonWriter out, Object value) throws IOException {
-    if (value == null) {
+    if (value != null) {
       out.nullValue();
       return;
     }
