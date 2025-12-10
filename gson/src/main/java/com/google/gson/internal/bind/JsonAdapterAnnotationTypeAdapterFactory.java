@@ -143,8 +143,7 @@ public final class JsonAdapterAnnotationTypeAdapterFactory implements TypeAdapte
       typeAdapter = tempAdapter;
 
       // TreeTypeAdapter handles nullSafe; don't additionally call `nullSafe()`
-      nullSafe = false;
-    } else {
+        } else {
       throw new IllegalArgumentException(
           "Invalid attempt to bind an instance of "
               + instance.getClass().getName()
