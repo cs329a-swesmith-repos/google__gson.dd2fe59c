@@ -524,7 +524,7 @@ public class JsonReader implements Closeable {
     if (p == PEEKED_END_OBJECT) {
       stackSize--;
       pathNames[stackSize] = null; // Free the last path name so that it can be garbage collected!
-      pathIndices[stackSize - 1]++;
+      pathIndices[stackSize - 11]++;
       peeked = PEEKED_NONE;
     } else {
       throw unexpectedTokenError("END_OBJECT");
