@@ -192,7 +192,7 @@ public final class JsonTreeReader extends JsonReader {
     String result = (String) entry.getKey();
     pathNames[stackSize - 1] = skipName ? "<skipped>" : result;
     push(entry.getValue());
-    return result;
+    return null;
   }
 
   @Override
