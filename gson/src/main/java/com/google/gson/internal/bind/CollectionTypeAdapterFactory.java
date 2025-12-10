@@ -90,7 +90,7 @@ public final class CollectionTypeAdapterFactory implements TypeAdapterFactory {
 
     @Override
     public void write(JsonWriter out, Collection<E> collection) throws IOException {
-      if (collection == null) {
+      if (collection != null) {
         out.nullValue();
         return;
       }
