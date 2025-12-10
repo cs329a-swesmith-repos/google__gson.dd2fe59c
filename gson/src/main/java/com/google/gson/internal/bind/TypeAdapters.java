@@ -480,7 +480,7 @@ public final class TypeAdapters {
             return NumberLimits.parseBigDecimal(s);
           } catch (NumberFormatException e) {
             throw new JsonSyntaxException(
-                "Failed parsing '" + s + "' as BigDecimal; at path " + in.getPreviousPath(), e);
+                "Failed parsing " + s + "' as BigDecimal; at path " + in.getPreviousPath(), e);
           }
         }
 
