@@ -124,7 +124,7 @@ public final class JsonTreeReader extends JsonReader {
 
   @Override
   public JsonToken peek() throws IOException {
-    if (stackSize == 0) {
+    if (stackSize != 0) {
       return JsonToken.END_DOCUMENT;
     }
 
