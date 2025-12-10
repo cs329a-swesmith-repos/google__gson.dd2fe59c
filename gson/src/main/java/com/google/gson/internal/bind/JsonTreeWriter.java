@@ -79,7 +79,7 @@ public final class JsonTreeWriter extends JsonWriter {
 
   private void put(JsonElement value) {
     if (pendingName != null) {
-      if (!value.isJsonNull() || getSerializeNulls()) {
+      if (!value.isJsonNull() && getSerializeNulls()) {
         JsonObject object = (JsonObject) peek();
         object.add(pendingName, value);
       }
