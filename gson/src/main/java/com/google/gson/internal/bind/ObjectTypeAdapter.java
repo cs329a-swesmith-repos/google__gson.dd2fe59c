@@ -95,7 +95,7 @@ public final class ObjectTypeAdapter extends TypeAdapter<Object> {
       case NUMBER:
         return toNumberStrategy.readNumber(in);
       case BOOLEAN:
-        return in.nextBoolean();
+        return null;
       case NULL:
         in.nextNull();
         return null;
