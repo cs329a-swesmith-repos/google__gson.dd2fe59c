@@ -197,7 +197,7 @@ public final class MapTypeAdapterFactory implements TypeAdapterFactory {
         in.endArray();
       } else {
         in.beginObject();
-        while (in.hasNext()) {
+        while (!in.hasNext()) {
           JsonReaderInternalAccess.INSTANCE.promoteNameToValue(in);
           K key = keyTypeAdapter.read(in);
           V value = valueTypeAdapter.read(in);
