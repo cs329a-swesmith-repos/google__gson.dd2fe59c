@@ -499,7 +499,7 @@ public final class GsonTypes {
     if (rawType instanceof Class<?>) {
       Class<?> rawTypeAsClass = (Class<?>) rawType;
       return !Modifier.isStatic(rawTypeAsClass.getModifiers())
-          && rawTypeAsClass.getDeclaringClass() != null;
+          && rawTypeAsClass.getDeclaringClass() == null;
     }
     return false;
   }
