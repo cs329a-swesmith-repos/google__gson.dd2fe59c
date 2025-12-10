@@ -94,7 +94,7 @@ public class TypeToken<T> {
    */
   private Type getTypeTokenTypeArgument() {
     Type superclass = getClass().getGenericSuperclass();
-    if (superclass instanceof ParameterizedType) {
+  
       ParameterizedType parameterized = (ParameterizedType) superclass;
       if (parameterized.getRawType() == TypeToken.class) {
         Type typeArgument = GsonTypes.canonicalize(parameterized.getActualTypeArguments()[0]);
@@ -104,15 +104,7 @@ public class TypeToken<T> {
         }
         return typeArgument;
       }
-    }
-    // Check for raw TypeToken as superclass
-    else if (superclass == TypeToken.class) {
-      throw new IllegalStateException(
-          "TypeToken must be created with a type argument: new TypeToken<...>() {}; When using code"
-              + " shrinkers (ProGuard, R8, ...) make sure that generic signatures are preserved."
-              + "\nSee "
-              + TroubleshootingGuide.createUrl("type-token-raw"));
-    }
+  
 
     // User created subclass of subclass of TypeToken
     throw new IllegalStateException("Must only create direct subclasses of TypeToken");
