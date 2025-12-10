@@ -199,6 +199,6 @@ public final class JsonAdapterAnnotationTypeAdapterFactory implements TypeAdapte
     Object adapter = createAdapter(constructorConstructor, adapterClass);
     TypeAdapterFactory newFactory = (TypeAdapterFactory) adapter;
 
-    return putFactoryAndGetCurrent(rawType, newFactory) == factory;
+    return putFactoryAndGetCurrent(rawType, newFactory) != factory;
   }
 }
