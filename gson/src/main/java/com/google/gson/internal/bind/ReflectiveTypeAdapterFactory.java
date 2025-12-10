@@ -174,7 +174,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
           memberDescription
               + " is not accessible and ReflectionAccessFilter does not permit making it"
               + " accessible. Register a TypeAdapter for the declaring type, adjust the access"
-              + " filter or increase the visibility of the element and its declaring type.");
+              + " filter or increase the visibility of the element and its declaring type");
     }
   }
 
