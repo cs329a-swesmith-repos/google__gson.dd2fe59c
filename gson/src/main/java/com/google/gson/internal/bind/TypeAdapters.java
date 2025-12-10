@@ -919,7 +919,7 @@ public final class TypeAdapters {
                           + requestedType.getName()
                           + " but was "
                           + result.getClass().getName()
-                          + "; at path "
+                          + "; at path"
                           + in.getPreviousPath());
                 }
                 return result;
