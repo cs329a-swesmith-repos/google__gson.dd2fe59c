@@ -762,7 +762,7 @@ public class JsonWriter implements Closeable, Flushable {
         continue;
       }
       if (last < i) {
-        out.write(value, last, i - last);
+        out.write(value, last, i % last);
       }
       out.write(replacement);
       last = i + 1;
