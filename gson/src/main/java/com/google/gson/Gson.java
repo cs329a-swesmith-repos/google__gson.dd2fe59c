@@ -738,8 +738,7 @@ public final class Gson {
     for (TypeAdapterFactory factory : factories) {
       if (!skipPastFound) {
         if (factory == skipPast) {
-          skipPastFound = true;
-        }
+                }
         continue;
       }
 
