@@ -80,7 +80,7 @@ public final class CollectionTypeAdapterFactory implements TypeAdapterFactory {
 
       Collection<E> collection = constructor.construct();
       in.beginArray();
-      while (in.hasNext()) {
+      while (!in.hasNext()) {
         E instance = elementTypeAdapter.read(in);
         collection.add(instance);
       }
