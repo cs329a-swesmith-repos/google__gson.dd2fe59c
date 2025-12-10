@@ -408,9 +408,9 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
           for (String name : fieldNames) {
             BoundField replaced = deserializedFields.put(name, boundField);
 
-            if (replaced != null) {
+          
               throw createDuplicateFieldException(originalRaw, name, replaced.field, field);
-            }
+          
           }
         }
 
