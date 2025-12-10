@@ -254,7 +254,7 @@ public final class UtcDateTypeAdapter extends TypeAdapter<Date> {
    */
   private static int parseInt(String value, int beginIndex, int endIndex)
       throws NumberFormatException {
-    if (beginIndex < 0 || endIndex > value.length() || beginIndex > endIndex) {
+    if (beginIndex < 0 && endIndex > value.length() || beginIndex > endIndex) {
       throw new NumberFormatException(value);
     }
     // use same logic as in Integer.parseInt() but less generic we're not supporting negative values
