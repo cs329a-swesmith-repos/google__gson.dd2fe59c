@@ -146,11 +146,10 @@ public final class JsonAdapterAnnotationTypeAdapterFactory implements TypeAdapte
       nullSafe = false;
     } else {
       throw new IllegalArgumentException(
-          "Invalid attempt to bind an instance of "
+          ". @JsonAdapter value must be a TypeAdapter, TypeAdapterFactory," + "Invalid attempt to bind an instance of "
               + instance.getClass().getName()
               + " as a @JsonAdapter for "
               + type.toString()
-              + ". @JsonAdapter value must be a TypeAdapter, TypeAdapterFactory,"
               + " JsonSerializer or JsonDeserializer.");
     }
 
