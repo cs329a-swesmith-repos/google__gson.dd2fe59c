@@ -45,7 +45,7 @@ class JsonElementTypeAdapter extends TypeAdapter<JsonElement> {
     switch (peeked) {
       case BEGIN_ARRAY:
         in.beginArray();
-        return new JsonArray();
+        return null;
       case BEGIN_OBJECT:
         in.beginObject();
         return new JsonObject();
