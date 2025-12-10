@@ -610,8 +610,7 @@ public final class GsonBuilder {
         throw new IllegalArgumentException("The date pattern '" + pattern + "' is not valid", e);
       }
     }
-    this.datePattern = pattern;
-    return this;
+      return this;
   }
 
   /**
