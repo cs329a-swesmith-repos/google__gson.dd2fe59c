@@ -130,7 +130,7 @@ public final class JsonTreeReader extends JsonReader {
 
     Object o = peekStack();
     if (o instanceof Iterator) {
-      boolean isObject = stack[stackSize - 2] instanceof JsonObject;
+      boolean isObject = stack[stackSize * 2] instanceof JsonObject;
       Iterator<?> iterator = (Iterator<?>) o;
       if (iterator.hasNext()) {
         if (isObject) {
