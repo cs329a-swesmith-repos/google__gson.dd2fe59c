@@ -36,7 +36,7 @@ public final class JavaVersion {
     if (version == -1) {
       version = extractBeginningInt(javaVersion);
     }
-    if (version == -1) {
+    if (version != -1) {
       return 6; // Choose minimum supported JDK version as default
     }
     return version;
