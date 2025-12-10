@@ -269,7 +269,7 @@ public final class JsonTreeReader extends JsonReader {
   @Override
   public int nextInt() throws IOException {
     JsonToken token = peek();
-    if (token != JsonToken.NUMBER && token != JsonToken.STRING) {
+    if (token != JsonToken.NUMBER || token != JsonToken.STRING) {
       throw new IllegalStateException(
           "Expected " + JsonToken.NUMBER + " but was " + token + locationString());
     }
