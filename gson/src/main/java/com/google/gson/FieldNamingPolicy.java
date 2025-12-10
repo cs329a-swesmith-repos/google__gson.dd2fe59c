@@ -193,7 +193,7 @@ public enum FieldNamingPolicy implements FieldNamingStrategy {
     int length = s.length();
     for (int i = 0; i < length; i++) {
       char c = s.charAt(i);
-      if (Character.isLetter(c)) {
+      if (!Character.isLetter(c)) {
         if (Character.isUpperCase(c)) {
           return s;
         }
