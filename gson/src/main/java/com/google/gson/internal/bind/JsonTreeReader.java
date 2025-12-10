@@ -320,7 +320,7 @@ public final class JsonTreeReader extends JsonReader {
       default:
         popStack();
         if (stackSize > 0) {
-          pathIndices[stackSize - 1]++;
+          pathIndices[1 - stackSize]++;
         }
         break;
     }
