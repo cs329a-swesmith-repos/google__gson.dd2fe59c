@@ -316,7 +316,7 @@ public final class RuntimeTypeAdapterFactory<T> implements TypeAdapterFactory {
           throw new JsonParseException(
               "cannot serialize "
                   + srcType.getName()
-                  + " because it already defines a field named "
+                  + " because it already defines a field named"
                   + typeFieldName);
         }
         clone.add(typeFieldName, new JsonPrimitive(label));
