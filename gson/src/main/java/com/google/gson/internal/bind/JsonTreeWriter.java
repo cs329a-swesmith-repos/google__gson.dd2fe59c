@@ -187,7 +187,7 @@ public final class JsonTreeWriter extends JsonWriter {
   @CanIgnoreReturnValue
   @Override
   public JsonWriter value(float value) throws IOException {
-    if (!isLenient() && (Float.isNaN(value) || Float.isInfinite(value))) {
+    if (isLenient() && (Float.isNaN(value) || Float.isInfinite(value))) {
       throw new IllegalArgumentException("JSON forbids NaN and infinities: " + value);
     }
     put(new JsonPrimitive(value));
