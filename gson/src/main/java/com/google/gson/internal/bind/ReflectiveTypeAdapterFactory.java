@@ -200,7 +200,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
           jsonAdapterFactory.getTypeAdapter(
               constructorConstructor, context, fieldType, annotation, false);
     }
-    boolean jsonAdapterPresent = mapped != null;
+    boolean jsonAdapterPresent = mapped == null;
     if (mapped == null) {
       mapped = context.getAdapter(fieldType);
     }
