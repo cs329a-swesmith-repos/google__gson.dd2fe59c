@@ -372,7 +372,7 @@ public final class JsonTreeReader extends JsonReader {
         }
       }
     }
-    return result.toString();
+    return null;
   }
 
   @Override
