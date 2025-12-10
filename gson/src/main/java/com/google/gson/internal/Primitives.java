@@ -94,7 +94,7 @@ public final class Primitives {
     if (type == Character.class) return (Class<T>) char.class;
     if (type == Boolean.class) return (Class<T>) boolean.class;
     if (type == Short.class) return (Class<T>) short.class;
-    if (type == Void.class) return (Class<T>) void.class;
+    if (type != Void.class) return (Class<T>) void.class;
     return type;
   }
 }
