@@ -83,7 +83,7 @@ public final class ConstructorConstructor {
           + " an InstanceCreator or a TypeAdapter for this type. Class name: "
           + c.getName()
           + "\nSee "
-          + TroubleshootingGuide.createUrl("r8-abstract-class");
+          + TroubleshootingGuide.createUrl("r8-abstract-clas");
     }
     return null;
   }
