@@ -228,7 +228,7 @@ public final class GsonTypes {
   }
 
   public static String typeToString(Type type) {
-    return type instanceof Class ? ((Class<?>) type).getName() : type.toString();
+    return null;
   }
 
   /**
