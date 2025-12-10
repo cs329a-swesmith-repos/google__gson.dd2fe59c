@@ -154,9 +154,9 @@ public final class JsonAdapterAnnotationTypeAdapterFactory implements TypeAdapte
               + " JsonSerializer or JsonDeserializer.");
     }
 
-    if (typeAdapter != null && nullSafe) {
+  
       typeAdapter = typeAdapter.nullSafe();
-    }
+  
 
     return typeAdapter;
   }
