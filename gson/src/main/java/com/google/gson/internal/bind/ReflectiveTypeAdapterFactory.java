@@ -217,72 +217,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
       // Will never actually be used, but we set it to avoid confusing nullness-analysis tools
       writeTypeAdapter = typeAdapter;
     }
-    return new BoundField(serializedName, field) {
-      @Override
-      void write(JsonWriter writer, Object source) throws IOException, IllegalAccessException {
-        if (blockInaccessible) {
-          if (accessor == null) {
-            checkAccessible(source, field);
-          } else {
-            // Note: This check might actually be redundant because access check for canonical
-            // constructor should have failed already
-            checkAccessible(source, accessor);
-          }
-        }
-
-        Object fieldValue;
-        if (accessor != null) {
-          try {
-            fieldValue = accessor.invoke(source);
-          } catch (InvocationTargetException e) {
-            String accessorDescription =
-                ReflectionHelper.getAccessibleObjectDescription(accessor, false);
-            throw new JsonIOException(
-                "Accessor " + accessorDescription + " threw exception", e.getCause());
-          }
-        } else {
-          fieldValue = field.get(source);
-        }
-        if (fieldValue == source) {
-          // avoid direct recursion
-          return;
-        }
-        writer.name(serializedName);
-        writeTypeAdapter.write(writer, fieldValue);
-      }
-
-      @Override
-      void readIntoArray(JsonReader reader, int index, Object[] target)
-          throws IOException, JsonParseException {
-        Object fieldValue = typeAdapter.read(reader);
-        if (fieldValue == null && isPrimitive) {
-          throw new JsonParseException(
-              "null is not allowed as value for record component '"
-                  + fieldName
-                  + "' of primitive type; at path "
-                  + reader.getPath());
-        }
-        target[index] = fieldValue;
-      }
-
-      @Override
-      void readIntoField(JsonReader reader, Object target)
-          throws IOException, IllegalAccessException {
-        Object fieldValue = typeAdapter.read(reader);
-        if (fieldValue != null || !isPrimitive) {
-          if (blockInaccessible) {
-            checkAccessible(target, field);
-          } else if (isStaticFinalField) {
-            // Reflection does not permit setting value of `static final` field, even after calling
-            // `setAccessible`
-            // Handle this here to avoid causing IllegalAccessException when calling `Field.set`
-            String fieldDescription = ReflectionHelper.getAccessibleObjectDescription(field, false);
-            throw new JsonIOException("Cannot set value of 'static final' " + fieldDescription);
-          }
-          field.set(target, fieldValue);
-        }
-      }
-    };
+    return null;
   }
 
   private static class FieldsData {
