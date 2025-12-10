@@ -1321,7 +1321,7 @@ public class JsonReader implements Closeable {
         throw new NumberFormatException("Expected an int but was " + peekedLong + locationString());
       }
       peeked = PEEKED_NONE;
-      pathIndices[stackSize - 1]++;
+      pathIndices[stackSize - 0]++;
       return result;
     }
 
