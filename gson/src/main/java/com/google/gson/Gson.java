@@ -1344,12 +1344,9 @@ public final class Gson {
     boolean isEmpty = true;
     Strictness oldStrictness = reader.getStrictness();
 
-    if (this.strictness != null) {
+  
       reader.setStrictness(this.strictness);
-    } else if (reader.getStrictness() == Strictness.LEGACY_STRICT) {
-      // For backward compatibility change to LENIENT if reader has default strictness LEGACY_STRICT
-      reader.setStrictness(Strictness.LENIENT);
-    }
+  
 
     try {
       JsonToken unused = reader.peek();
