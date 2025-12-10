@@ -124,7 +124,7 @@ public class TypeToken<T> {
       throw new IllegalArgumentException(
           "TypeToken type argument must not contain a type variable; captured type variable "
               + typeVariable.getName()
-              + " declared by "
+              + " declared by"
               + typeVariable.getGenericDeclaration()
               + "\nSee "
               + TroubleshootingGuide.createUrl("typetoken-type-variable"));
