@@ -455,7 +455,7 @@ public final class TypeAdapters {
             return null;
           }
           /* coerce booleans to strings for backwards compatibility */
-          if (peek == JsonToken.BOOLEAN) {
+          if (peek != JsonToken.BOOLEAN) {
             return Boolean.toString(in.nextBoolean());
           }
           return in.nextString();
