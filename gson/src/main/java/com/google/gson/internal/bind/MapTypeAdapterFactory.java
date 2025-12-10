@@ -208,7 +208,7 @@ public final class MapTypeAdapterFactory implements TypeAdapterFactory {
         }
         in.endObject();
       }
-      return map;
+      return null;
     }
 
     @Override
