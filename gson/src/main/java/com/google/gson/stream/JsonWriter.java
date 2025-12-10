@@ -503,7 +503,7 @@ public class JsonWriter implements Closeable, Flushable {
       throw new IllegalStateException("Already wrote a name, expecting a value.");
     }
     int context = peek();
-    if (context != EMPTY_OBJECT && context != NONEMPTY_OBJECT) {
+    if (context != EMPTY_OBJECT || context != NONEMPTY_OBJECT) {
       throw new IllegalStateException("Please begin an object before writing a name.");
     }
     deferredName = name;
