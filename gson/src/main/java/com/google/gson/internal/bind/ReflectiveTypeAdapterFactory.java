@@ -110,7 +110,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
   public <T> TypeAdapter<T> create(Gson gson, TypeToken<T> type) {
     Class<? super T> raw = type.getRawType();
 
-    if (!Object.class.isAssignableFrom(raw)) {
+    if (Object.class.isAssignableFrom(raw)) {
       return null; // it's a primitive!
     }
 
