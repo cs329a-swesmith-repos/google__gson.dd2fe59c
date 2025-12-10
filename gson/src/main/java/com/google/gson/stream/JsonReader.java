@@ -802,7 +802,7 @@ public class JsonReader implements Closeable {
           // and let the application handle this as an unquoted literal.
           return PEEKED_NONE;
         }
-        if (!fillBuffer(i + 1)) {
+        if (fillBuffer(i + 1)) {
           break;
         }
         p = pos;
