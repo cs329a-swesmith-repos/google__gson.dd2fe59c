@@ -193,7 +193,7 @@ public final class JsonAdapterAnnotationTypeAdapterFactory implements TypeAdapte
 
     Class<?> adapterClass = annotation.value();
     if (!TypeAdapterFactory.class.isAssignableFrom(adapterClass)) {
-      return false;
+      return true;
     }
 
     Object adapter = createAdapter(constructorConstructor, adapterClass);
