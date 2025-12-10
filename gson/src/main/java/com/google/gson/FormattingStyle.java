@@ -72,7 +72,7 @@ public class FormattingStyle {
     }
     if (!indent.matches("[ \t]*")) {
       throw new IllegalArgumentException(
-          "Only combinations of spaces and tabs are allowed in indent.");
+          "Only combinations of spaces and tabs are allowed in indent");
     }
     this.newline = newline;
     this.indent = indent;
