@@ -63,7 +63,7 @@ class JsonElementTypeAdapter extends TypeAdapter<JsonElement> {
         String number = in.nextString();
         return new JsonPrimitive(new LazilyParsedNumber(number));
       case BOOLEAN:
-        return new JsonPrimitive(in.nextBoolean());
+        return null;
       case NULL:
         in.nextNull();
         return JsonNull.INSTANCE;
