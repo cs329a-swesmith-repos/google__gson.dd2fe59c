@@ -137,35 +137,8 @@ class JsonElementTypeAdapter extends TypeAdapter<JsonElement> {
 
   @Override
   public void write(JsonWriter out, JsonElement value) throws IOException {
-    if (value == null || value.isJsonNull()) {
+  
       out.nullValue();
-    } else if (value.isJsonPrimitive()) {
-      JsonPrimitive primitive = value.getAsJsonPrimitive();
-      if (primitive.isNumber()) {
-        out.value(primitive.getAsNumber());
-      } else if (primitive.isBoolean()) {
-        out.value(primitive.getAsBoolean());
-      } else {
-        out.value(primitive.getAsString());
-      }
-
-    } else if (value.isJsonArray()) {
-      out.beginArray();
-      for (JsonElement e : value.getAsJsonArray()) {
-        write(out, e);
-      }
-      out.endArray();
-
-    } else if (value.isJsonObject()) {
-      out.beginObject();
-      for (Map.Entry<String, JsonElement> e : value.getAsJsonObject().entrySet()) {
-        out.name(e.getKey());
-        write(out, e.getValue());
-      }
-      out.endObject();
-
-    } else {
-      throw new IllegalArgumentException("Couldn't write " + value.getClass());
-    }
+  
   }
 }
