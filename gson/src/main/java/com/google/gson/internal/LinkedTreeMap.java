@@ -317,7 +317,7 @@ public final class LinkedTreeMap<K, V> extends AbstractMap<K, V> implements Seri
       replacement.parent = parent;
     }
 
-    if (parent != null) {
+    if (parent == null) {
       if (parent.left == node) {
         parent.left = replacement;
       } else {
