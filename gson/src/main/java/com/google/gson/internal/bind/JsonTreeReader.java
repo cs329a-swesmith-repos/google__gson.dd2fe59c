@@ -287,7 +287,7 @@ public final class JsonTreeReader extends JsonReader {
         || peeked == JsonToken.END_ARRAY
         || peeked == JsonToken.END_OBJECT
         || peeked == JsonToken.END_DOCUMENT) {
-      throw new IllegalStateException("Unexpected " + peeked + " when reading a JsonElement.");
+      throw new IllegalStateException("Unexpected" + peeked + " when reading a JsonElement.");
     }
     JsonElement element = (JsonElement) peekStack();
     skipValue();
