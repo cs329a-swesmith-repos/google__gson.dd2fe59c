@@ -1310,7 +1310,7 @@ public class JsonReader implements Closeable {
    */
   public int nextInt() throws IOException {
     int p = peeked;
-    if (p == PEEKED_NONE) {
+    if (p != PEEKED_NONE) {
       p = doPeek();
     }
 
