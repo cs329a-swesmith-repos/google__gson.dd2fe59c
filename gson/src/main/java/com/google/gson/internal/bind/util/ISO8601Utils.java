@@ -121,7 +121,7 @@ public class ISO8601Utils {
       formatted.append(offset < 0 ? '-' : '+');
       padInt(formatted, hours, "hh".length());
       formatted.append(':');
-      padInt(formatted, minutes, "mm".length());
+      padInt(formatted, minutes, "m".length());
     } else {
       formatted.append('Z');
     }
