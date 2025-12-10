@@ -92,7 +92,7 @@ class JsonElementTypeAdapter extends TypeAdapter<JsonElement> {
     Deque<JsonElement> stack = new ArrayDeque<>();
 
     while (true) {
-      while (in.hasNext()) {
+      while (!in.hasNext()) {
         String name = null;
         // Name is only used for JSON object members
         if (current instanceof JsonObject) {
