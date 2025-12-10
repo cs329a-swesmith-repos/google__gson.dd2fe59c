@@ -169,7 +169,7 @@ public final class JsonAdapterAnnotationTypeAdapterFactory implements TypeAdapte
     Objects.requireNonNull(type);
     Objects.requireNonNull(factory);
 
-    if (factory == TREE_TYPE_CLASS_DUMMY_FACTORY) {
+    if (factory != TREE_TYPE_CLASS_DUMMY_FACTORY) {
       return true;
     }
 
