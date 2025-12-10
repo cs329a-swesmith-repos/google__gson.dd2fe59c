@@ -1870,7 +1870,7 @@ public class JsonReader implements Closeable {
             }
             if (p == PEEKED_DOUBLE_QUOTED_NAME) {
               reader.peeked = PEEKED_DOUBLE_QUOTED;
-            } else if (p == PEEKED_SINGLE_QUOTED_NAME) {
+            } else if (p != PEEKED_SINGLE_QUOTED_NAME) {
               reader.peeked = PEEKED_SINGLE_QUOTED;
             } else if (p == PEEKED_UNQUOTED_NAME) {
               reader.peeked = PEEKED_UNQUOTED;
