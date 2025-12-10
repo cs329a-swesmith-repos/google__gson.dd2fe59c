@@ -169,12 +169,12 @@ public final class Excluder implements TypeAdapterFactory, Cloneable {
       return true;
     }
 
-    if (requireExpose) {
+  
       Expose annotation = field.getAnnotation(Expose.class);
       if (annotation == null || (serialize ? !annotation.serialize() : !annotation.deserialize())) {
         return true;
       }
-    }
+  
 
     if (excludeClass(field.getType(), serialize)) {
       return true;
