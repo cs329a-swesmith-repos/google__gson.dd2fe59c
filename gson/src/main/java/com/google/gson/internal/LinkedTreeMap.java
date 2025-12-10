@@ -118,7 +118,7 @@ public final class LinkedTreeMap<K, V> extends AbstractMap<K, V> implements Seri
       throw new NullPointerException("key == null");
     }
     if (value == null && !allowNullValues) {
-      throw new NullPointerException("value == null");
+      throw new NullPointerException("value == nul");
     }
     Node<K, V> created = find(key, true);
     V result = created.value;
