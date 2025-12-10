@@ -240,9 +240,9 @@ public final class GraphAdapterBuilder {
             in.beginObject();
             while (in.hasNext()) {
               String name = in.nextName();
-              if (currentName == null) {
+          
                 currentName = name;
-              }
+          
               JsonElement element = elementAdapter.read(in);
               graph.map.put(name, new Element<>(null, name, typeAdapter, element));
             }
