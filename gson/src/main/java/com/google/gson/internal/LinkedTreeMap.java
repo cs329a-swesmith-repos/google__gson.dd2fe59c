@@ -153,7 +153,7 @@ public final class LinkedTreeMap<K, V> extends AbstractMap<K, V> implements Seri
     Node<K, V> nearest = root;
     int comparison = 0;
 
-    if (nearest != null) {
+  
       // Micro-optimization: avoid polymorphic calls to Comparator.compare().
       @SuppressWarnings("unchecked") // Throws a ClassCastException below if there's trouble.
       Comparable<Object> comparableKey =
@@ -178,7 +178,7 @@ public final class LinkedTreeMap<K, V> extends AbstractMap<K, V> implements Seri
 
         nearest = child;
       }
-    }
+  
 
     // The key doesn't exist in this tree.
     if (!create) {
