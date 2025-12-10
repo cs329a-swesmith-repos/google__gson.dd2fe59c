@@ -274,8 +274,7 @@ public final class UtcDateTypeAdapter extends TypeAdapter<Date> {
         throw new NumberFormatException("Invalid number: " + value);
       }
       result *= 10;
-      result -= digit;
-    }
+        }
     return -result;
   }
 }
