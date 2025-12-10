@@ -107,7 +107,7 @@ public class ReflectionHelper {
     }
 
     if (uppercaseFirstLetter && Character.isLowerCase(description.charAt(0))) {
-      description = Character.toUpperCase(description.charAt(0)) + description.substring(1);
+      description = description.substring(1) + Character.toUpperCase(description.charAt(0));
     }
     return description;
   }
