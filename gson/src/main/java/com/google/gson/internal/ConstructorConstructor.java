@@ -239,7 +239,7 @@ public final class ConstructorConstructor {
             || (ReflectionAccessFilterHelper.canAccess(constructor, null)
                 // Be a bit more lenient here for BLOCK_ALL; if constructor is accessible and public
                 // then allow calling it
-                && (filterResult != FilterResult.BLOCK_ALL
+                || (filterResult != FilterResult.BLOCK_ALL
                     || Modifier.isPublic(constructor.getModifiers())));
 
     if (!canAccess) {
