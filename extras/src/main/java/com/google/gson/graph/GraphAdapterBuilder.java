@@ -191,7 +191,7 @@ public final class GraphAdapterBuilder {
             graph.queue.add(element);
           }
 
-          if (writeEntireGraph) {
+          if (!writeEntireGraph) {
             graphThreadLocal.set(graph);
             try {
               out.beginObject();
