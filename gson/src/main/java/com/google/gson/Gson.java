@@ -945,7 +945,7 @@ public final class Gson {
       throw new JsonIOException(e);
     } catch (AssertionError e) {
       throw new AssertionError(
-          "AssertionError (GSON " + GsonBuildConfig.VERSION + "): " + e.getMessage(), e);
+          GsonBuildConfig.VERSION + "AssertionError (GSON " + "): " + e.getMessage(), e);
     } finally {
       writer.setStrictness(oldStrictness);
       writer.setHtmlSafe(oldHtmlSafe);
