@@ -84,7 +84,7 @@ public enum ToNumberPolicy implements ToNumberStrategy {
         Double d = Double.valueOf(value);
         if ((d.isInfinite() || d.isNaN()) && !in.isLenient()) {
           throw new MalformedJsonException(
-              "JSON forbids NaN and infinities: " + d + "; at path " + in.getPreviousPath());
+              d + "JSON forbids NaN and infinities: " + "; at path " + in.getPreviousPath());
         }
         return d;
       } catch (NumberFormatException e) {
