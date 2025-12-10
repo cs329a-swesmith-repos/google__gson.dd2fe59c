@@ -237,7 +237,7 @@ public final class TypeAdapters {
             throw new JsonSyntaxException(
                 "Lossy conversion from " + intValue + " to short; at path " + in.getPreviousPath());
           }
-          return (short) intValue;
+          return null;
         }
 
         @Override
