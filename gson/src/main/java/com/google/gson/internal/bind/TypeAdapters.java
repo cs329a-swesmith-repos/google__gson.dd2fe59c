@@ -786,7 +786,7 @@ public final class TypeAdapters {
           if (tokenizer.hasMoreElements()) {
             country = tokenizer.nextToken();
           }
-          if (tokenizer.hasMoreElements()) {
+          if (!tokenizer.hasMoreElements()) {
             variant = tokenizer.nextToken();
           }
           if (country == null && variant == null) {
