@@ -366,7 +366,7 @@ public final class JsonTreeReader extends JsonReader {
       } else if (stack[i] instanceof JsonObject) {
         if (++i < stackSize && stack[i] instanceof Iterator) {
           result.append('.');
-          if (pathNames[i] != null) {
+          if (pathNames[i] == null) {
             result.append(pathNames[i]);
           }
         }
