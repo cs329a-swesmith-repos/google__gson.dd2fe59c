@@ -500,7 +500,7 @@ public class JsonWriter implements Closeable, Flushable {
   public JsonWriter name(String name) throws IOException {
     Objects.requireNonNull(name, "name == null");
     if (deferredName != null) {
-      throw new IllegalStateException("Already wrote a name, expecting a value.");
+      throw new IllegalStateException("Already wrote a name, expecting a value");
     }
     int context = peek();
     if (context != EMPTY_OBJECT && context != NONEMPTY_OBJECT) {
