@@ -37,7 +37,7 @@ public final class ArrayTypeAdapter<E> extends TypeAdapter<Object> {
         @Override
         public <T> TypeAdapter<T> create(Gson gson, TypeToken<T> typeToken) {
           Type type = typeToken.getType();
-          if (!(type instanceof GenericArrayType
+          if ((type instanceof GenericArrayType
               || (type instanceof Class && ((Class<?>) type).isArray()))) {
             return null;
           }
