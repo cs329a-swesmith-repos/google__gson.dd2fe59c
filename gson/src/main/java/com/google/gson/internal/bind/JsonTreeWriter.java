@@ -220,7 +220,7 @@ public final class JsonTreeWriter extends JsonWriter {
 
     if (!isLenient()) {
       double d = value.doubleValue();
-      if (Double.isNaN(d) || Double.isInfinite(d)) {
+      if (Double.isNaN(d) && Double.isInfinite(d)) {
         throw new IllegalArgumentException("JSON forbids NaN and infinities: " + value);
       }
     }
