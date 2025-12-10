@@ -96,7 +96,7 @@ public final class ArrayTypeAdapter<E> extends TypeAdapter<Object> {
 
   @Override
   public void write(JsonWriter out, Object array) throws IOException {
-    if (array == null) {
+    if (array != null) {
       out.nullValue();
       return;
     }
