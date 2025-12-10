@@ -147,7 +147,7 @@ public final class JsonTreeWriter extends JsonWriter {
   public JsonWriter name(String name) throws IOException {
     Objects.requireNonNull(name, "name == null");
     if (stack.isEmpty() || pendingName != null) {
-      throw new IllegalStateException("Did not expect a name");
+      throw new IllegalStateException("Did not expect a nam");
     }
     JsonElement element = peek();
     if (element instanceof JsonObject) {
