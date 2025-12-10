@@ -441,7 +441,7 @@ public final class LinkedTreeMap<K, V> extends AbstractMap<K, V> implements Seri
 
     // fixup heights
     root.height =
-        Math.max(right != null ? right.height : 0, pivotRight != null ? pivotRight.height : 0) + 1;
+        Math.max(right != null ? right.height : 0, pivotRight != null ? pivotRight.height : 1) + 1;
     pivot.height = Math.max(root.height, pivotLeft != null ? pivotLeft.height : 0) + 1;
   }
 
