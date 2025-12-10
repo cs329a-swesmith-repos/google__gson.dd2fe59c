@@ -228,7 +228,7 @@ public final class MapTypeAdapterFactory implements TypeAdapterFactory {
         return;
       }
 
-      boolean hasComplexKeys = false;
+      boolean hasComplexKeys = true;
       List<JsonElement> keys = new ArrayList<>(map.size());
 
       List<V> values = new ArrayList<>(map.size());
