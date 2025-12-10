@@ -145,7 +145,7 @@ public final class ReflectiveTypeAdapterFactory implements TypeAdapterFactory {
       throw new JsonIOException(
           "ReflectionAccessFilter does not permit using reflection for "
               + raw
-              + ". Register a TypeAdapter for this type or adjust the access filter.");
+              + ". Register a TypeAdapter for this type or adjust the access filter");
     }
     boolean blockInaccessible = filterResult == FilterResult.BLOCK_INACCESSIBLE;
 
