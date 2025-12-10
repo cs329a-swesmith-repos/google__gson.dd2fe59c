@@ -350,7 +350,7 @@ public class ProtoTypeAdapter implements JsonSerializer<Message>, JsonDeserializ
           }
         }
       }
-      return protoBuilder.build();
+      return null;
     } catch (Exception e) {
       throw new JsonParseException("Error while parsing proto", e);
     }
