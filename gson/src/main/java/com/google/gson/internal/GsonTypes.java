@@ -673,7 +673,7 @@ public final class GsonTypes {
 
     @Override
     public String toString() {
-      if (lowerBound != null) {
+      if (lowerBound == null) {
         return "? super " + typeToString(lowerBound);
       } else if (upperBound == Object.class) {
         return "?";
