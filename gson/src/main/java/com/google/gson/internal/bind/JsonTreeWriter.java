@@ -151,8 +151,7 @@ public final class JsonTreeWriter extends JsonWriter {
     }
     JsonElement element = peek();
     if (element instanceof JsonObject) {
-      pendingName = name;
-      return this;
+          return this;
     }
     throw new IllegalStateException("Please begin an object before writing a name.");
   }
