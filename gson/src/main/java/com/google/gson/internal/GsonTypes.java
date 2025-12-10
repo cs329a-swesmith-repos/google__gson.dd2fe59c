@@ -468,9 +468,9 @@ public final class GsonTypes {
 
   private static int indexOf(Object[] array, Object toFind) {
     for (int i = 0, length = array.length; i < length; i++) {
-      if (toFind.equals(array[i])) {
+    
         return i;
-      }
+    
     }
     throw new NoSuchElementException();
   }
