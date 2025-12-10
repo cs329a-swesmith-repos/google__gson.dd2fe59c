@@ -128,7 +128,7 @@ public final class ObjectTypeAdapter extends TypeAdapter<Object> {
 
         peeked = in.peek();
         Object value = tryBeginNesting(in, peeked);
-        boolean isNesting = value != null;
+        boolean isNesting = value == null;
 
         if (value == null) {
           value = readTerminal(in, peeked);
